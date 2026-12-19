@@ -2,7 +2,7 @@
 
 An end-to-end Power BI project: cleaning and shaping raw CSVs, building a star/snowflake data model, writing DAX measures, and designing an interactive executive dashboard for a multi-country grocery chain.
 
-![dashboard_screenshot](Mavans_Market.png)
+![Dashboard preview](dashboard_screenshots/Mavans_Market.png)
 
 ## 📌 Business Problem
 MavenMarket is a grocery chain with 24 stores across the USA, Canada and Mexico. Leadership wants one place to monitor **sales, profit, margin and product returns**, compare stores and regions, and see how the current month is tracking against the previous one.
